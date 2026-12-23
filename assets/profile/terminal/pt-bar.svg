@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="46" viewBox="0 0 800 46" preserveAspectRatio="none" font-family="ui-monospace, Menlo, Consolas, monospace">
+<title>@Jet-black999 Texto ↗</title>
+<rect width="100%" height="100%" fill="#30332C"/>
+<circle cx="36" cy="23" r="4.5" fill="#FFBE70"/>
+<circle cx="53" cy="23" r="4.5" fill="#B78A54"/>
+<circle cx="70" cy="23" r="4.5" fill="#786344"/>
+<text x="400.0" y="29" font-size="16" fill="#F4F1E8" text-anchor="middle">@Jet-black999</text>
+<text x="764" y="29" font-size="15" fill="#FFBE70" text-anchor="end">Texto ↗</text>
+</svg>

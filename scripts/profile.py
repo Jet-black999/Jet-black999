@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 import subprocess
+from terminal import generate
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = ROOT / "scripts" / "recent.json"
@@ -59,7 +60,10 @@ def main():
         json.loads(SNAPSHOT.read_text(encoding="utf-8"))
         if args.offline else fetch()
     )
-    update([ROOT / "README.md", ROOT / "README.en.md"], records)
+    sources = [ROOT / "profile.md", ROOT / "profile.en.md"]
+    update(sources, records)
+    for source in sources:
+        generate(source)
     SNAPSHOT.write_text(
         json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" preserveAspectRatio="none" font-family="ui-monospace, Menlo, Consolas, monospace">
+<title>Sobre mim Estudo Engenharia de Computação na Universidade Estadual do Rio Grande do Sul (UERGS). Tenho interesse em entender a computação desde a arquitetura de hardware e a programação de baixo nível até APIs, aplicações web e sistemas de inteligência artificial. Gosto de integrar essas camadas em projetos que resolvem problemas concretos. Projetos selecionados</title>
+<rect width="100%" height="100%" fill="#20231E"/>
+<path d="M36 26.5H764" stroke="#44483D"/>
+<g transform="translate(32 46.0) scale(1.1)"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4.5 20v-1.5A5.5 5.5 0 0 1 10 13h4a5.5 5.5 0 0 1 5.5 5.5V20" transform="translate(8 8)" fill="none" stroke="#FFBE70" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="82" y="77" font-size="26" fill="#FFBE70" text-anchor="start" font-weight="bold">Sobre mim</text>
+<text x="36" y="114" font-size="19" fill="#F4F1E8" text-anchor="start">Estudo Engenharia de Computação na Universidade Estadual do</text>
+<text x="36" y="142" font-size="19" fill="#F4F1E8" text-anchor="start">Rio Grande do Sul (UERGS). Tenho interesse em entender a</text>
+<text x="36" y="170" font-size="19" fill="#F4F1E8" text-anchor="start">computação desde a arquitetura de hardware e a programação de</text>
+<text x="36" y="198" font-size="19" fill="#F4F1E8" text-anchor="start">baixo nível até APIs, aplicações web e sistemas de</text>
+<text x="36" y="226" font-size="19" fill="#F4F1E8" text-anchor="start">inteligência artificial. Gosto de integrar essas camadas em</text>
+<text x="36" y="254" font-size="19" fill="#F4F1E8" text-anchor="start">projetos que resolvem problemas concretos.</text>
+<path d="M36 280.5H764" stroke="#44483D"/>
+<g transform="translate(32 300.0) scale(1.1)"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z M10 11l-3 3 3 3m4-6 3 3-3 3" transform="translate(8 8)" fill="none" stroke="#FFBE70" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="82" y="331" font-size="26" fill="#FFBE70" text-anchor="start" font-weight="bold">Projetos selecionados</text>
+</svg>

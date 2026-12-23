@@ -20,7 +20,7 @@ jobs:
         run: python3 scripts/profile.py
       - name: Commit updated links
         run: |
-          git add README.md README.en.md scripts/recent.json
+          git add README.md README.en.md profile.md profile.en.md assets/profile/terminal scripts/recent.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

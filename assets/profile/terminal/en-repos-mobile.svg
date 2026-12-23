@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="56" viewBox="0 0 160 56" preserveAspectRatio="none" font-family="ui-monospace, Menlo, Consolas, monospace">
+<title>Repositories</title>
+<rect width="100%" height="100%" fill="#20231E"/>
+<rect x="4" y="6" width="152.0" height="42" rx="6" fill="#30332C"/>
+<text x="80.0" y="33" font-size="16" fill="#FFBE70" text-anchor="middle" font-weight="bold">Repositories</text>
+</svg>
