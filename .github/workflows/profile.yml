@@ -13,7 +13,7 @@ jobs:
     if: github.repository == 'Jet-black999/Jet-black999'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Refresh both language versions
         env:
           GH_TOKEN: ${{ github.token }}
