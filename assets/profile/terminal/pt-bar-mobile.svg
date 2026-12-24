@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="46" viewBox="0 0 400 46" preserveAspectRatio="none" font-family="ui-monospace, Menlo, Consolas, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="43" viewBox="0 0 400 43" preserveAspectRatio="none" font-family="IBM Plex Mono, JetBrains Mono, Source Code Pro, ui-monospace, Menlo, Consolas, monospace">
 <title>@Jet-black999 Texto ↗</title>
-<rect width="100%" height="100%" fill="#30332C"/>
-<circle cx="22" cy="23" r="4.5" fill="#FFBE70"/>
-<circle cx="39" cy="23" r="4.5" fill="#B78A54"/>
-<circle cx="56" cy="23" r="4.5" fill="#786344"/>
-<text x="200.0" y="29" font-size="16" fill="#F4F1E8" text-anchor="middle">@Jet-black999</text>
-<text x="378" y="29" font-size="15" fill="#FFBE70" text-anchor="end">Texto ↗</text>
+<rect width="100%" height="100%" fill="#191C18"/>
+<path transform="translate(22 14)" fill="#FFBE70" d="M0 0H14L11 3H3V13H14L11 16H0Z M5 6.5H13L10 9.5H5Z M16 0H27L30 3V8L27 11H21V8H26L27 7V4L26 3H19V16H16Z"/>
+<text x="64" y="27" font-size="14" fill="#F4F1E8" text-anchor="start">@Jet-black999</text>
+<text x="378" y="27" font-size="14" fill="#FFBE70" text-anchor="end">Texto ↗</text>
+<g stroke="#8F7651" fill="none"><path d="M193 19.5H249l6 6H294 M196 25.5H237m22-6H297"/><circle cx="193" cy="25.5" r="2.5"/><circle cx="297" cy="25.5" r="2.5"/></g>
+<path d="M0 42.5H400" stroke="#44483D"/>
 </svg>

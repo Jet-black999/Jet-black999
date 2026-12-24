@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="284" viewBox="0 0 400 284" preserveAspectRatio="none" font-family="ui-monospace, Menlo, Consolas, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="241" viewBox="0 0 400 241" preserveAspectRatio="none" font-family="IBM Plex Mono, JetBrains Mono, Source Code Pro, ui-monospace, Menlo, Consolas, monospace">
 <title>PipeSurf Residência TIC · projeto colaborativo Participei do desenvolvimento de uma solução de análise de código com IA, integrada ao Azure DevOps e com processamento assíncrono e bancos relacionais e vetoriais. Azure DevOps · IA · bancos relacionais e vetoriais</title>
 <rect width="100%" height="100%" fill="#20231E"/>
-<g transform="translate(18 12.0) scale(0.85)"><path d="M8 6 2 12l6 6m8-12 6 6-6 6M14 3 10 21" transform="translate(8 8)" fill="none" stroke="#FFBE70" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="55" y="36" font-size="17" fill="#F4F1E8" text-anchor="start" font-weight="bold">PipeSurf</text>
-<text x="22" y="61" font-size="16" fill="#FFBE70" text-anchor="start">Residência TIC · projeto</text>
-<text x="22" y="84" font-size="16" fill="#FFBE70" text-anchor="start">colaborativo</text>
-<text x="22" y="114" font-size="17" fill="#F4F1E8" text-anchor="start">Participei do desenvolvimento de</text>
-<text x="22" y="139" font-size="17" fill="#F4F1E8" text-anchor="start">uma solução de análise de código</text>
-<text x="22" y="164" font-size="17" fill="#F4F1E8" text-anchor="start">com IA, integrada ao Azure DevOps</text>
-<text x="22" y="189" font-size="17" fill="#F4F1E8" text-anchor="start">e com processamento assíncrono e</text>
-<text x="22" y="214" font-size="17" fill="#F4F1E8" text-anchor="start">bancos relacionais e vetoriais.</text>
-<text x="22" y="242" font-size="16" fill="#C3C8BA" text-anchor="start">Azure DevOps · IA · bancos</text>
-<text x="22" y="265" font-size="16" fill="#C3C8BA" text-anchor="start">relacionais e vetoriais</text>
+<g transform="translate(18 8.0) scale(0.75)"><path d="M8 6 2 12l6 6m8-12 6 6-6 6M14 3 10 21" transform="translate(8 8)" fill="none" stroke="#FFBE70" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="51" y="29" font-size="16" fill="#F4F1E8" text-anchor="start" font-weight="bold">PipeSurf</text>
+<text x="22" y="53" font-size="15" fill="#FFBE70" text-anchor="start">Residência TIC · projeto colaborativo</text>
+<text x="22" y="81" font-size="16" fill="#F4F1E8" text-anchor="start">Participei do desenvolvimento de uma</text>
+<text x="22" y="104" font-size="16" fill="#F4F1E8" text-anchor="start">solução de análise de código com IA,</text>
+<text x="22" y="127" font-size="16" fill="#F4F1E8" text-anchor="start">integrada ao Azure DevOps e com</text>
+<text x="22" y="150" font-size="16" fill="#F4F1E8" text-anchor="start">processamento assíncrono e bancos</text>
+<text x="22" y="173" font-size="16" fill="#F4F1E8" text-anchor="start">relacionais e vetoriais.</text>
+<text x="22" y="200" font-size="15" fill="#C3C8BA" text-anchor="start">Azure DevOps · IA · bancos relacionais</text>
+<text x="22" y="222" font-size="15" fill="#C3C8BA" text-anchor="start">e vetoriais</text>
 </svg>
